@@ -16,7 +16,7 @@ services:
       - JWT_ALGORITHM=${JWT_ALGORITHM:-HS256}
       - JWT_EXPIRE_HOURS=${JWT_EXPIRE_HOURS:-24}
       - APP_NAME=${APP_NAME:-ContractLens}
-      - APP_VERSION=${APP_VERSION:-2.6.0}
+      - APP_VERSION=${APP_VERSION:-1.0.0}
       - DEBUG=${DEBUG:-false}
     volumes:
       - ./backend/uploads:/app/uploads
