@@ -37,6 +37,11 @@ frontend/.vite/
 *.png
 *.txt
 
+# PACT 工作流文件
+.pact/
+.claude/
+CLAUDE.md
+
 # OS
 .DS_Store
 Thumbs.db
